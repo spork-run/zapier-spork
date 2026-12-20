@@ -17,7 +17,7 @@ const takeScreenshot = {
   },
   operation: {
     inputFields: [
-      { key: 'url', label: 'Website URL', type: 'string', required: true, helpText: 'Public webpage URL to capture (e.g. https://example.com).' },
+      { key: 'url', label: 'Website URL', type: 'string', required: true, helpText: 'Public webpage URL to capture (for example, `https://example.com`).' },
       {
         key: 'viewport_preset',
         label: 'Viewport Preset',

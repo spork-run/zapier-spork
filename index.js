@@ -6,6 +6,9 @@ const { creates, searches } = require('./actions');
 module.exports = {
   version,
   platformVersion,
+  flags: {
+    cleanInputData: false,
+  },
   authentication,
   beforeRequest: [addBearerHeader],
   afterResponse: [handleErrors],
