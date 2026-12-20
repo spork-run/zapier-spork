@@ -15,7 +15,7 @@ const authentication = {
       type: 'password',
       required: true,
       helpText:
-        'Generate a scoped API key in your [Spork dashboard](https://spork.run/app/keys). Free accounts include 100 free credits with no card required.',
+        'Generate a scoped API key in your [Spork dashboard](https://spork.run/app/keys). Free accounts include 1,000 free credits with no card required.',
     },
   ],
   connectionLabel: '{{account_id}} ({{tier}})',

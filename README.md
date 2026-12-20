@@ -2,7 +2,7 @@
 
 **More tools than you can shake a fork or spoon at.**
 
-Official Zapier Platform CLI integration for [Spork](https://spork.run) — eight everyday web & media APIs behind one API key (`https://api.spork.run`), starting at \$0.005/call with 100 free credits and no card required.
+Official Zapier Platform CLI integration for [Spork](https://spork.run) — eight everyday web & media APIs behind one API key (`https://api.spork.run`), starting at \$0.005/call with 1,000 free credits and no card required.
 
 ## Actions Included
 - **Take Website Screenshot** (`POST /v1/screenshot`)
