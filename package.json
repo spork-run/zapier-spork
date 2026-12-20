@@ -1,6 +1,6 @@
 {
   "name": "zapier-spork",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "More tools than you can shake a fork or spoon at. Official Zapier integration for Spork.",
   "main": "index.js",
   "license": "MIT",
