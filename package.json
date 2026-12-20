@@ -1,0 +1,25 @@
+{
+  "name": "zapier-spork",
+  "version": "1.0.0",
+  "description": "More tools than you can shake a fork or spoon at. Official Zapier integration for Spork.",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://spork.run/automations/zapier",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spork-run/zapier-spork.git"
+  },
+  "scripts": {
+    "test": "node --test test/contract.test.mjs",
+    "validate": "zapier-platform validate"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.4.0"
+  },
+  "devDependencies": {
+    "zapier-platform-cli": "19.4.0"
+  }
+}
